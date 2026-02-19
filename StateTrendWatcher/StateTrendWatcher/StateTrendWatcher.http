@@ -1,0 +1,6 @@
+@StateTrendWatcher_HostAddress = http://localhost:5207
+
+GET {{StateTrendWatcher_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
